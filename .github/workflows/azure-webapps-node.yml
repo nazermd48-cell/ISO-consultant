@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Md. Nazer - ISO Consultant</title>
+<style>
+body {font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f0f4fa; color: #333;}
+header {background: #1e40af; color: white; text-align: center; padding: 60px 20px;}
+header h1 {margin: 0; font-size: 40px;}
+header p {margin: 10px 0; font-size: 18px;}
+section {max-width: 1000px; margin: auto; padding: 40px 20px;}
+h2 {color: #1e40af; margin-bottom: 20px;}
+.services, .projects {display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;}
+.card {background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);}
+.card h3 {margin-top: 0;}
+footer {background: #1e40af; color: white; text-align: center; padding: 40px 20px;}
+.btn {display: inline-block; background: white; color: #1e40af; padding: 10px 20px; font-weight: bold; border-radius: 5px; text-decoration: none; margin-top: 15px;}
+</style>
+</head>
+<body>
+<header>
+<h1>Md. Nazer</h1>
+<p>ISO Implementation & Compliance Consultant</p>
+<p>Helping businesses achieve ISO certification with audit-ready documentation & compliance support.</p>
+<a href="#contact" class="btn">Get in Touch</a>
+</header>
+
+
+<section>
+<h2>About Me</h2>
+<p>I am an ISO Implementation Specialist with over 10 years of experience in ISO 27001, ISO 9001, ISO 14001, and ISO 45001. I support organizations in achieving certification by delivering policies, procedures, risk registers, internal audits, and training programs.</p>
+</section>
+
+
+<section>
+<h2>My Services</h2>
+<div class="services">
+<div class="card">
+<h3>ISO Implementation</h3>
+<ul>
+<li>Gap Analysis & Risk Assessment</li>
+<li>Documentation (Manuals, Policies, SOPs, SoA)</li>
+<li>Internal Audit Support</li>
+</ul>
+</div>
+<div class="card">
+<h3>Training & Awareness</h3>
+<ul>
+<li>Employee Training Materials (Slides, Handbooks)</li>
+<li>ISMS/QMS Awareness Sessions</li>
+</ul>
+</div>
+<div class="card">
+<h3>Compliance & Governance</h3>
+<ul>
+<li>Vendor Evaluation & Supplier Risk</li>
+<li>Business Continuity & Disaster Recovery (BCP/DRP)</li>
+</ul>
+</div>
+</div>
+</section>
+
+
+<section>
+<h2>Projects</h2>
+<div class="projects">
+<div class="card">
+<h3>ISO 27001:2022 Implementation</h3>
+<p>Successfully led the ISO 27001:2022 ISMS implementation for Link3 Technologies, covering IT services, managed services, and enterprise solutions.</p>
+</div>
+<div class="card">
+<h3>ISO 9001 QMS Support</h3>
+<p>Developed QMS documentation and audit support for manufacturing companies to improve operational efficiency and compliance.</p>
+</div>
+</div>
+</section>
+
+
+<footer id="contact">
+<h2>Get in Touch</h2>
+<p>Let’s work together to achieve your ISO certification goals.</p>
+<a href="mailto:example@email.com" class="btn">Contact Me</a>
+<p style="margin-top:15px;">Email: example@email.com | LinkedIn | Upwork | Fiverr</p>
+</footer>
+</body>
+</html>
